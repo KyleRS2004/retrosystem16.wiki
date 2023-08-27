@@ -1,0 +1,7 @@
+** Retrosystem16 Manual
+
+Section: Commands
+
+“version” outputs the version of the OS.
+“bootscreen” outputs the menu that appears upon boot. (Haven't made the bootscreen just yet, but I want something like DOS that tells about a bit about the OS installed and such.)
+
